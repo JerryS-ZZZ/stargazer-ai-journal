@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-04T01:09:57.6885957+00:00",
+  "updated": "2026-12-05T07:55:53.9046581+00:00",
   "articles": [
+    {
+      "source": "IT之家",
+      "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
+      "summary": "据彭博社报道，当地时间 4 日，英国国王查尔斯三世在白金汉宫举行招待会，与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊的高管共同 发布一套联合制定的原则 。",
+      "category": "政策观察",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/449.htm"
+    },
+    {
+      "source": "IT之家",
+      "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+      "summary": "Anthropic 联合创始人、负责规模化安全事务的 Sam McCandlish 当地时间 12 月 4 日表示，外界普遍高估了 Anthropic 训练 Claude 模型所需的计算资源。",
+      "category": "行业动态",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/448.htm"
+    },
+    {
+      "source": "IT之家",
+      "title": "微软 Edge 浏览器计划下月上线“AI 维修师”",
+      "summary": "微软 Edge 浏览器计划下月上线“AI 维修师”",
+      "category": "行业动态",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/445.htm"
+    },
+    {
+      "source": "IT之家",
+      "title": "微软 Win11 预览新功能：USB4 串连多台 PC，组团本地跑 AI",
+      "summary": "微软今天（12 月 5 日）面向 Experimental（未来平台）通道，推送 Windows 11 Build 29716.1001 预览版更新， 新增“基于 USB4 的 RDMA”功能。",
+      "category": "行业动态",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/420.htm"
+    },
+    {
+      "source": "IT之家",
+      "title": "B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道",
+      "summary": "B站宣布推出 AI 开源先锋计划，号称“面向 AI 开发者与 AI 研究员提供亿级流量与生态资源专项扶持”， 加入计划的开发者在B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量 。",
+      "category": "行业动态",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/401.htm"
+    },
+    {
+      "source": "IT之家",
+      "title": "淘宝闪购升级听障骑手无障碍功能，依托 AI 技术助力骑手与外界互动",
+      "summary": "淘宝闪购宣布进一步升级骑手无障碍功能，依托 AI 技术帮助听障骑手进行无障碍沟通，同时进一步保证其安全性。",
+      "category": "行业动态",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/397.htm"
+    },
+    {
+      "source": "IT之家",
+      "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+      "summary": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+      "category": "行业动态",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/370.htm"
+    },
+    {
+      "source": "IT之家",
+      "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+      "summary": "据《商业内幕》报道，比尔 · 盖茨向美国第 120 届国会的连任议员和新任议员提出建议。",
+      "category": "行业动态",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/359.htm"
+    },
+    {
+      "source": "IT之家",
+      "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+      "summary": "科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。",
+      "category": "行业动态",
+      "date": "2026-12-05",
+      "url": "https://www.ithome.com/1/037/356.htm"
+    },
     {
       "source": "IT之家",
       "summary": "谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”， 帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。",
@@ -243,11 +315,11 @@
     },
     {
       "source": "中国网信网",
-      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
-      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
       "title": "四部门发布《人工智能生成合成内容标识办法》",
+      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
+      "category": "政策观察",
       "date": "2025-03-14",
-      "category": "政策观察"
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
     }
   ]
 }
