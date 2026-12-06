@@ -1,6 +1,101 @@
 {
-  "updated": "2026-12-05T07:55:53.9046581+00:00",
   "articles": [
+    {
+      "url": "https://www.ithome.com/1/037/687.htm",
+      "summary": "聚焦“人工智能 +”脑机接口，国家知识产权局发布专利申请指引",
+      "category": "行业动态",
+      "title": "聚焦“人工智能 +”脑机接口，国家知识产权局发布专利申请指引",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/681.htm",
+      "summary": "天思智慧 (SKYSI) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒。",
+      "category": "行业动态",
+      "title": "天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/679.htm",
+      "summary": "谷歌 DeepMind 工程师瓦伦 · 莫汉今天在 X 平台宣布，Antigravity 的周活跃用户已突破 500 万。",
+      "category": "行业动态",
+      "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/677.htm",
+      "summary": "欧洲两家芯片设计企业 SiPearl、Axelera AI 当地时间本月 3 日共同发布了欧洲首款主权人工智能专用服务器。",
+      "category": "行业动态",
+      "title": "结合双方芯片：SiPearl、Axelera AI 共推欧洲首款主权人工智能专用服务器",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/674.htm",
+      "summary": "MiniMax 今日举办 2026 伙伴日活动。",
+      "category": "行业动态",
+      "title": "MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/666.htm",
+      "summary": "德国 Linux 兼容 PC 品牌 TUXEDO 当地时间本月 4 日带来了 InfinityBook Pro (IBP) 14 – Gen11 - AMD 笔记本电脑。",
+      "category": "行业动态",
+      "title": "TUXEDO 推出 IBP 14 – Gen11 - AMD 笔电，配备锐龙 AI 9 HX 470",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/651.htm",
+      "summary": "AMD 当前仅面向商业端推出了 \"Gorgon Halo\" 处理器，即锐龙 AI Max PRO 400 系列；消费级的锐龙 AI Max 还停留在 \"Strix Halo\" 上。",
+      "category": "行业动态",
+      "title": "非 \"PRO\" 版 AMD 锐龙 AI Max+ 495 处理器现身，铭凡 MS-S1 MAX 搭载",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/650.htm",
+      "summary": "Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥",
+      "category": "行业动态",
+      "title": "Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/614.htm",
+      "summary": "2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。",
+      "category": "行业动态",
+      "title": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/607.htm",
+      "summary": "咪咕音乐宣布正式发布自主研发的“咕得国风音乐模型（MGC Music）”，号称是“首个立足中华传统音乐体系、具备强可控生成能力的中国特色音乐大模型”。",
+      "category": "行业动态",
+      "title": "咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/599.htm",
+      "summary": "一名任职于 Anthropic 的数学家上个月利用 Claude，破解了数学界最知名的未解难题。",
+      "category": "行业动态",
+      "title": "Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/593.htm",
+      "summary": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
+      "category": "行业动态",
+      "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
+      "date": "2026-12-06",
+      "source": "IT之家"
+    },
     {
       "source": "IT之家",
       "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
@@ -314,12 +409,13 @@
       "date": "2026-12-02"
     },
     {
-      "source": "中国网信网",
-      "title": "四部门发布《人工智能生成合成内容标识办法》",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
       "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
       "category": "政策观察",
+      "title": "四部门发布《人工智能生成合成内容标识办法》",
       "date": "2025-03-14",
-      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+      "source": "中国网信网"
     }
-  ]
+  ],
+  "updated": "2026-12-06T07:42:00.5172247+00:00"
 }
