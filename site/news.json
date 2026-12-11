@@ -1,6 +1,85 @@
 {
-  "updated": "2026-12-10T14:33:10.5190001+00:00",
   "articles": [
+    {
+      "title": "闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易",
+      "url": "https://www.ithome.com/1/040/761.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "闲鱼官方今日发布关于规范 AI 相关商品及服务的治理公告，明确了重点治理范围、发布与交易要求及处理方式。",
+      "category": "行业动态"
+    },
+    {
+      "title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+      "url": "https://www.ithome.com/1/040/757.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "12 月初，苹果在上海办了一场 Apple at Work 活动，这个活动主要就是面向企业客户的商务解决方案与案例展示项目，而这次活动到场分享的四家企业分别是三顿半、哈啰、小鹏和汪氏皮影。",
+      "category": "行业动态"
+    },
+    {
+      "title": "雷鸟 iO+ AI 智能眼镜亮相：首发第四代彩色光学系统，全新空间景深",
+      "url": "https://www.ithome.com/1/040/750.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "雷鸟 iO+ AI 智能眼镜今日在技术发布会上亮相，将于春季正式发布。",
+      "category": "行业动态"
+    },
+    {
+      "title": "消息称快手可灵 AI 全新 4.5 preview 模型已启动超前内测，支持 45 秒画面内容直出",
+      "url": "https://www.ithome.com/1/040/748.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "据《科创板日报》今日报道，可灵 AI 全新 4.5 preview 模型已启动超前内测，或将于近期正式上线。",
+      "category": "行业动态"
+    },
+    {
+      "title": "小米 AI 眼镜 Pro 搭载恒玄科技 BES2800BP 芯片：集成多核 CPU，支持低功耗 Wi-Fi 6",
+      "url": "https://www.ithome.com/1/040/747.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "恒玄科技今日宣布，小米昨日刚刚发布的小米 AI 眼镜 Pro 搭载的正是其 BES2800BP 芯片。",
+      "category": "行业动态"
+    },
+    {
+      "title": "Anthropic CEO 达里奥谈减压秘诀：把重大决定讲给自己的马听",
+      "url": "https://www.ithome.com/1/040/688.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》杂志 2026 年年度人物。",
+      "category": "行业动态"
+    },
+    {
+      "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
+      "url": "https://www.ithome.com/1/040/622.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
+      "category": "行业动态"
+    },
+    {
+      "title": "高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空",
+      "url": "https://www.ithome.com/1/040/620.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "高德地图 12 月 11 日宣布，联合北京天文馆发布 AI 星空地图，覆盖全部 88 个星座及近 3000 颗恒星，提供名称、亮度、距离等信息，并支持 全模态交互 。",
+      "category": "行业动态"
+    },
+    {
+      "title": "尼日利亚等六国边境系统被曝漏洞：OpenAI 奥尔特曼、微软比尔 · 盖茨护照信息遭泄露",
+      "url": "https://www.ithome.com/1/040/612.htm",
+      "date": "2026-12-11",
+      "source": "IT之家",
+      "summary": "尼日利亚、埃塞俄比亚、加纳、斐济、斯里兰卡和赞比亚六个国家的边境管理系统曝出严重安全漏洞，导致全球数百万旅客的护照、签证及个人信息面临泄露风险。",
+      "category": "行业动态"
+    },
+    {
+      "title": "谷歌 AI 再攻生命科学：DeepMind 推出 AlphaFold Kinome 模型，从预测蛋白质结构到破解细胞“通信网络”",
+      "url": "https://www.ithome.com/1/040/153.htm",
+      "date": "2026-12-10",
+      "source": "IT之家",
+      "summary": "谷歌 AI 再攻生命科学：DeepMind 推出 AlphaFold Kinome 模型，从预测蛋白质结构到破解细胞“通信网络”",
+      "category": "模型发布"
+    },
     {
       "category": "行业动态",
       "date": "2026-12-10",
@@ -626,12 +705,13 @@
       "date": "2026-12-02"
     },
     {
-      "category": "政策观察",
-      "date": "2025-03-14",
-      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
-      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
       "title": "四部门发布《人工智能生成合成内容标识办法》",
-      "source": "中国网信网"
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "date": "2025-03-14",
+      "source": "中国网信网",
+      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
+      "category": "政策观察"
     }
-  ]
+  ],
+  "updated": "2026-12-11T15:16:41.1171041+00:00"
 }
