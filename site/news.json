@@ -1,5 +1,94 @@
 {
+  "updated": "2026-12-12T14:53:09.1086020+00:00",
   "articles": [
+    {
+      "source": "IT之家",
+      "summary": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/041/040.htm",
+      "date": "2026-12-12",
+      "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练"
+    },
+    {
+      "source": "IT之家",
+      "summary": "DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/041/036.htm",
+      "date": "2026-12-12",
+      "title": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，前端升级至 React 19"
+    },
+    {
+      "source": "IT之家",
+      "summary": "井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/041/034.htm",
+      "date": "2026-12-12",
+      "title": "井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入"
+    },
+    {
+      "source": "IT之家",
+      "summary": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/041/033.htm",
+      "date": "2026-12-12",
+      "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存"
+    },
+    {
+      "source": "IT之家",
+      "summary": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/041/023.htm",
+      "date": "2026-12-12",
+      "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破"
+    },
+    {
+      "source": "IT之家",
+      "summary": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/041/022.htm",
+      "date": "2026-12-12",
+      "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型"
+    },
+    {
+      "source": "IT之家",
+      "summary": "据《财经》杂志，12 月 11 日，菲尔兹奖得主、清华大学讲席教授丘成桐在特别主旨演讲中指出：“科学界对 AI 有很多不同看法。",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/040/973.htm",
+      "date": "2026-12-12",
+      "title": "丘成桐：必须加大基础科学投入，让科学家与 AI 和产业界共同发展"
+    },
+    {
+      "source": "IT之家",
+      "summary": "今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiaux）发文称，GPT-6.3 Astra 能够较好地响应用户提出的时间限制。",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/040/972.htm",
+      "date": "2026-12-12",
+      "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答"
+    },
+    {
+      "source": "IT之家",
+      "summary": "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/040/962.htm",
+      "date": "2026-12-12",
+      "title": "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营"
+    },
+    {
+      "source": "IT之家",
+      "summary": "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/040/956.htm",
+      "date": "2026-12-12",
+      "title": "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税"
+    },
+    {
+      "source": "IT之家",
+      "summary": "Anthropic 研究院于 12 月 10 日发布报告，称 219 种推演情景全部表明 AI 能力正在加速提升， 最快 2028 年底前后超越顶尖人类专家。",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/040/951.htm",
+      "date": "2026-12-12",
+      "title": "219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家"
+    },
     {
       "title": "闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易",
       "url": "https://www.ithome.com/1/040/761.htm",
@@ -705,13 +794,12 @@
       "date": "2026-12-02"
     },
     {
-      "title": "四部门发布《人工智能生成合成内容标识办法》",
-      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
-      "date": "2025-03-14",
       "source": "中国网信网",
       "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
-      "category": "政策观察"
+      "category": "政策观察",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "date": "2025-03-14",
+      "title": "四部门发布《人工智能生成合成内容标识办法》"
     }
-  ],
-  "updated": "2026-12-11T15:16:41.1171041+00:00"
+  ]
 }
