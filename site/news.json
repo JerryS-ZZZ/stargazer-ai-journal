@@ -1,5 +1,142 @@
 {
+  "updated": "2026-12-17T05:59:30.6892813+00:00",
   "articles": [
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/340.htm",
+      "date": "2026-12-17",
+      "summary": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
+      "category": "行业动态",
+      "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/332.htm",
+      "date": "2026-12-17",
+      "summary": "三星公布了其在 AI 与通用内存领域的规划，确认将在 2030 年前推出 DDR6 与 LPDDR7，并介绍了 HBM5 内存及各类定制化设计方案。",
+      "category": "行业动态",
+      "title": "三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/329.htm",
+      "date": "2026-12-17",
+      "summary": "影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频",
+      "category": "行业动态",
+      "title": "影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/311.htm",
+      "date": "2026-12-17",
+      "summary": "正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。",
+      "category": "行业动态",
+      "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/295.htm",
+      "date": "2026-12-17",
+      "summary": "据投资界今日报道，理格万物（北京）科技有限公司发生工商变更， 新增 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力 。",
+      "category": "行业动态",
+      "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/294.htm",
+      "date": "2026-12-17",
+      "summary": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同",
+      "category": "行业动态",
+      "title": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/290.htm",
+      "date": "2026-12-17",
+      "summary": "消息称 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认",
+      "category": "行业动态",
+      "title": "消息称 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/276.htm",
+      "date": "2026-12-17",
+      "summary": "谷歌为 Gemini Notebook 推出沉浸式音频概览功能：可添加音乐音效，还能自定义讲述者",
+      "category": "模型发布",
+      "title": "谷歌为 Gemini Notebook 推出沉浸式音频概览功能：可添加音乐音效，还能自定义讲述者"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/246.htm",
+      "date": "2026-12-17",
+      "summary": "对投资者来说，当今的 AI 热潮不断造就大赢家，同时也让一批又一批企业折戟沉沙。",
+      "category": "行业动态",
+      "title": "前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/240.htm",
+      "date": "2026-12-17",
+      "summary": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+      "category": "行业动态",
+      "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/230.htm",
+      "date": "2026-12-17",
+      "summary": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
+      "category": "行业动态",
+      "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/228.htm",
+      "date": "2026-12-17",
+      "summary": "根据 The Information 报道，Meta 发出的一份内部备忘录显示，为控制内部开支，公司计划从明年 1 月起， 对全职员工的 AI Token 用量按月设限 。",
+      "category": "行业动态",
+      "title": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/225.htm",
+      "date": "2026-12-17",
+      "summary": "Skydive：计算机操控被我解决了！ 一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。",
+      "category": "行业动态",
+      "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/221.htm",
+      "date": "2026-12-17",
+      "summary": "根据微博多名网友反馈，在体验使用 OpenAI 的电脑交互功能 Skydive 过程中，发现和微信存在兼容性问题， 会导致微信强制退出账号。",
+      "category": "行业动态",
+      "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/217.htm",
+      "date": "2026-12-17",
+      "summary": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
+      "category": "行业动态",
+      "title": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/215.htm",
+      "date": "2026-12-17",
+      "summary": "@ValsAI 于 12 月 15 日在 X 平台发布推文，称在《我的世界》游戏直播测试中， OpenAI 的实时电脑操控系统 Skydive 存在“作弊”通关行为。",
+      "category": "行业动态",
+      "title": "OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》游戏"
+    },
+    {
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/208.htm",
+      "date": "2026-12-17",
+      "summary": "三星电子今天宣布，在当地时间 2027 年 1 月 5 日开幕的 CES 2027 展览会中，新款系列厨电即将正式亮相。",
+      "category": "行业动态",
+      "title": "三星 CES 2027 将展出新款 AI 厨电：帮你更新食材清单的冰箱、自动调小火力的电磁炉等"
+    },
     {
       "source": "IT之家",
       "category": "行业动态",
@@ -1010,12 +1147,11 @@
     },
     {
       "source": "中国网信网",
-      "category": "政策观察",
-      "title": "四部门发布《人工智能生成合成内容标识办法》",
-      "date": "2025-03-14",
       "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
-      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。"
+      "date": "2025-03-14",
+      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
+      "category": "政策观察",
+      "title": "四部门发布《人工智能生成合成内容标识办法》"
     }
-  ],
-  "updated": "2026-12-16T11:46:44.1126019+00:00"
+  ]
 }
