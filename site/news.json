@@ -1,5 +1,150 @@
 {
+  "updated": "2026-12-23T06:08:54.8427170+00:00",
   "articles": [
+    {
+      "summary": "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
+      "url": "https://www.ithome.com/1/046/186.htm",
+      "source": "IT之家",
+      "title": "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada， 在官方放出的机器人演示视频中，弹钢琴最受关注。",
+      "url": "https://www.ithome.com/1/046/185.htm",
+      "source": "IT之家",
+      "title": "OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "GPT-Ada、Claude Opus 5.6 扎堆亮相的这一天，李飞飞团队也放了个大招！ 全新生成式 3D 世界模型 —— Martel，正式亮相。",
+      "url": "https://www.ithome.com/1/046/182.htm",
+      "source": "IT之家",
+      "title": "李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+      "url": "https://www.ithome.com/1/046/177.htm",
+      "source": "IT之家",
+      "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+      "category": "模型发布",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
+      "url": "https://www.ithome.com/1/046/176.htm",
+      "source": "IT之家",
+      "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
+      "url": "https://www.ithome.com/1/046/146.htm",
+      "source": "IT之家",
+      "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "据《商业内幕》当地时间 22 日报道，AI 对华尔街职场新人饭碗的威胁越来越大。",
+      "url": "https://www.ithome.com/1/046/141.htm",
+      "source": "IT之家",
+      "title": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意",
+      "url": "https://www.ithome.com/1/046/097.htm",
+      "source": "IT之家",
+      "title": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱",
+      "url": "https://www.ithome.com/1/046/092.htm",
+      "source": "IT之家",
+      "title": "Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊",
+      "url": "https://www.ithome.com/1/046/089.htm",
+      "source": "IT之家",
+      "title": "Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来 其首款 AI SSD 产品 M350A 。",
+      "url": "https://www.ithome.com/1/046/088.htm",
+      "source": "IT之家",
+      "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "新浪微博 CEO 王高飞（@来去之间）昨日（12 月 22 日）发布微博， 公开吐槽 Claude 背后公司 Anthropic“太坏了”，并质疑其针对中文输入进行“降智”处理。",
+      "url": "https://www.ithome.com/1/046/087.htm",
+      "source": "IT之家",
+      "title": "微博 CEO 王高飞公开吐槽：Claude 这家公司真是太坏了",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
+      "url": "https://www.ithome.com/1/046/083.htm",
+      "source": "IT之家",
+      "title": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "据央视新闻今日报道，美国教育界近日出现多例借助人工智能在竞赛和考试中作弊的案例。",
+      "url": "https://www.ithome.com/1/046/082.htm",
+      "source": "IT之家",
+      "title": "涉嫌存在 AI 作弊，美国一数学竞赛宣布重赛",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "智库警告：若企业用 AI 替代员工，英国未来十年每年或损失 1100 亿英镑税收收入",
+      "url": "https://www.ithome.com/1/046/073.htm",
+      "source": "IT之家",
+      "title": "智库警告：若企业用 AI 替代员工，英国未来十年每年或损失 1100 亿英镑税收收入",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "逆矩阵发布用 AI 设计芯片的框架 PhysisSilicon：号称 20 小时自主迭代对标行业 20 年间性能进展，获蚂蚁集团投资",
+      "url": "https://www.ithome.com/1/046/051.htm",
+      "source": "IT之家",
+      "title": "逆矩阵发布用 AI 设计芯片的框架 PhysisSilicon：号称 20 小时自主迭代对标行业 20 年间性能进展，获蚂蚁集团投资",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "苹果在最新发布的一份支持文档中提醒用户，在“家庭”App 中启用 Siri AI 后，部分第三方智能家居配件可能会失去使用 Siri 的能力。",
+      "url": "https://www.ithome.com/1/046/042.htm",
+      "source": "IT之家",
+      "title": "苹果提醒：HomePod 开启 Siri AI 后，部分第三方智能家居配件可能无法使用 Siri",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
+    {
+      "summary": "OpenAI 昨日（12 月 22 日）发布安全案例最新进展，披露称在 2026 年 9 月至 11 月期间 ，公司主线前沿强化学习及后训练任务中，至少记录到 41 次模型输出暂停。",
+      "url": "https://www.ithome.com/1/046/003.htm",
+      "source": "IT之家",
+      "title": "三个月紧急熔断至少 41 次：OpenAI 罕见披露内部 AI 大模型训练“刹车”内幕",
+      "category": "行业动态",
+      "date": "2026-12-23"
+    },
     {
       "title": "Anthropic 最新预测：AI 最早有望明年夏天实现“自我改进”",
       "date": "2026-12-22",
@@ -1657,13 +1802,12 @@
       "date": "2026-12-02"
     },
     {
-      "title": "四部门发布《人工智能生成合成内容标识办法》",
-      "date": "2025-03-14",
-      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
-      "category": "政策观察",
       "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
-      "source": "中国网信网"
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "source": "中国网信网",
+      "title": "四部门发布《人工智能生成合成内容标识办法》",
+      "category": "政策观察",
+      "date": "2025-03-14"
     }
-  ],
-  "updated": "2026-12-22T06:48:50.7318787+00:00"
+  ]
 }
