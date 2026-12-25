@@ -1,5 +1,118 @@
 {
+  "updated": "2026-12-25T06:14:53.1734167+00:00",
   "articles": [
+    {
+      "url": "https://www.ithome.com/1/047/416.htm",
+      "summary": "市场研究机构 CounterPoint Research 发布报告，对苹果新款智能家居设备 HomeView 的战略定位进行分析。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/403.htm",
+      "summary": "Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生”。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/376.htm",
+      "summary": "当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/337.htm",
+      "summary": "MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/336.htm",
+      "summary": "@棋士柯洁 昨日（12 月 24 日）发布微博， 分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/335.htm",
+      "summary": "国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示， 2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123% 。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/302.htm",
+      "summary": "据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/299.htm",
+      "summary": "《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/298.htm",
+      "summary": "让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/289.htm",
+      "summary": "AI 药物研发热潮正在为生命科学设备行业带来新的增长预期。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "总市值 8 个月上涨 33%！AI 药物研发带火超百家生命科技企业"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/285.htm",
+      "summary": "彭博社昨日（12 月 24 日）发布博文，报道称券商纷纷推出 AI 交易机器人，散户交易热度随之升温。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "超 200 万散户已入局：券商狂推 AI 炒股，专家泼冷水称高频不等于高收益"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/275.htm",
+      "summary": "当地时间 23 日，据美媒 Semafor 报道，一批支持开源 AI 的研究人员、企业和非营利组织 尝试在华盛顿组建联盟，为即将到来的 AI 政策博弈做准备 。",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/273.htm",
+      "summary": "马斯克圣诞放大招：原定 Grok 4.9 的强力 AI 模型，直接提前变 4.8",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "马斯克圣诞放大招：原定 Grok 4.9 的强力 AI 模型，直接提前变 4.8"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/271.htm",
+      "summary": "黑客用 AI 智能体冒充空军上校注册美国国防部账号，成功入侵 3 家国防供应商",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "category": "行业动态",
+      "title": "黑客用 AI 智能体冒充空军上校注册美国国防部账号，成功入侵 3 家国防供应商"
+    },
     {
       "summary": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
       "date": "2026-12-24",
@@ -2001,13 +2114,12 @@
       "date": "2026-12-02"
     },
     {
-      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
-      "date": "2025-03-14",
-      "title": "四部门发布《人工智能生成合成内容标识办法》",
-      "source": "中国网信网",
       "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
-      "category": "政策观察"
+      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
+      "source": "中国网信网",
+      "date": "2025-03-14",
+      "category": "政策观察",
+      "title": "四部门发布《人工智能生成合成内容标识办法》"
     }
-  ],
-  "updated": "2026-12-24T06:16:03.8368319+00:00"
+  ]
 }
