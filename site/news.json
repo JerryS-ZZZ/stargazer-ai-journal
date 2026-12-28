@@ -1,6 +1,109 @@
 {
-  "updated": "2026-12-27T05:53:23.4734615+00:00",
   "articles": [
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/431.htm",
+      "summary": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "魅族 AI 小方块开启预约，1 月 6 日发布",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/428.htm",
+      "summary": "魅族 AI 小方块现已在京东开启预约，定价暂未公布，新机将于 1 月 6 日 14:30 发布。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "AI 当阅卷老师：韩国首尔拟于 2030 年在全市学校普及 AI 主观题评阅系统",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/427.htm",
+      "summary": "AI 当阅卷老师：韩国首尔拟于 2030 年在全市学校普及 AI 主观题评阅系统"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/403.htm",
+      "summary": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "我国境内发现针对人工智能开发环境的木马病毒：会恶意“挖矿”，还意图窃取用户浏览器登录凭据等",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/361.htm",
+      "summary": "我国境内发现针对人工智能开发环境的木马病毒：会恶意“挖矿”，还意图窃取用户浏览器登录凭据等"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "《Science》最新发现：被患者不断反驳后，AI 大概率会放弃正确医疗建议",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/355.htm",
+      "summary": "哈佛医学院、康奈尔大学威尔医学院等机构于当地时间 12 月 24 日在《Science》发表研究， 发现 AI 大模型在患者抗拒的情况下，大概率会放弃安全医疗建议 。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "摩根士丹利：2031 年 Anthropic 企业 IT 支出占比将升至 11%",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/354.htm",
+      "summary": "摩根士丹利估算，Anthropic 在企业信息技术支出中的占比， 将从 2026 年的 1% 升至 2031 年的约 11% 。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "科大讯飞 AI 陪伴台灯 LL‑20Pro 上架：支持智能坐姿引导、AI 学伴智能问答，1499 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/344.htm",
+      "summary": "科大讯飞现已在京东上架“科大讯飞 AI 陪伴台灯 LL‑20Pro”，该产品主打“AI 智能坐姿引导”及“AI 学伴智能问答”功能， 定价为 1499 元 。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "网友让 AI 解决马桶水溅屁股难题，图纸坐标已开源",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/338.htm",
+      "summary": "亏贼！上厕所被马桶水溅到屁股的百年难题，终于被不用马桶的 AI 解决了～ 最近，一位名叫 @noclipepe 的外国小哥，决定用先进 AI 工具保护屁屁，vibe coding 一款好马桶。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/330.htm",
+      "summary": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "我国人工智能法草案今日提请审议",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/329.htm",
+      "summary": "据央视新闻报道，《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "“AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/321.htm",
+      "summary": "诺贝尔奖得主杰弗里 · 辛顿周日在美国广播公司的《本周》节目中表示，随着 AI 模型越来越智能、高效，人类可能面临一场大规模危机。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "行业动态",
+      "title": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/318.htm",
+      "summary": "魅族科技今日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30 全网直播。"
+    },
     {
       "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
       "source": "IT之家",
@@ -2346,12 +2449,13 @@
       "date": "2026-12-02"
     },
     {
+      "date": "2025-03-14",
+      "category": "政策观察",
       "title": "四部门发布《人工智能生成合成内容标识办法》",
       "source": "中国网信网",
-      "category": "政策观察",
       "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
-      "date": "2025-03-14",
       "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。"
     }
-  ]
+  ],
+  "updated": "2026-12-28T06:47:58.5291212+00:00"
 }
