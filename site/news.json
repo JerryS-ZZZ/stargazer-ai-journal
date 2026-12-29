@@ -1,6 +1,174 @@
 {
   "articles": [
     {
+      "url": "https://www.ithome.com/1/049/101.htm",
+      "date": "2026-12-29",
+      "title": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
+      "category": "行业动态",
+      "summary": "《日经中文网》今天（12 月 29 日）发布， 报道称 DeepSeek 等中国 AI 企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以应对美国管制。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/099.htm",
+      "date": "2026-12-29",
+      "title": "三星电子设备体验部门引入办公 AI 智能体“角宿一”，旨在提高生产力",
+      "category": "行业动态",
+      "summary": "据韩媒 Etnews 今天报道，三星电子近日为设备体验（DX）部门员工部署办公 AI 智能体“角宿一”（Spica）。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/087.htm",
+      "date": "2026-12-29",
+      "title": "AI 讲段子拼不过人类：盲测 141 幅漫画配文，74% 回合惨败",
+      "category": "行业动态",
+      "summary": "AI 懂幽默吗？AI 数据公司 Mercor 于 12 月 22 日发布最新研究报告，其答案是“目前还不太行”。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/071.htm",
+      "date": "2026-12-29",
+      "title": "AI 时代越努力越吃亏？360 周鸿祎谈“大睡理论”",
+      "category": "行业动态",
+      "summary": "360 集团创始人、董事长周鸿祎今天（12 月 29 日）发布微博， 谈到近期流行的“大睡理论”，指出 AI 越进化，越要避开“贬值的努力”。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/060.htm",
+      "date": "2026-12-29",
+      "title": "高盛：预计明年 AI 投资支出将达 1.4 万亿美元",
+      "category": "行业动态",
+      "summary": "高盛：预计明年 AI 投资支出将达 1.4 万亿美元",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/045.htm",
+      "date": "2026-12-29",
+      "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
+      "category": "行业动态",
+      "summary": "路透社昨日（12 月 28 日）发布博文，一批来自大型人工智能（AI）公司的研究人员，近日通过法庭文件首次较为具体地披露了公司内部的安全隐患。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/042.htm",
+      "date": "2026-12-29",
+      "title": "普及率超全球水平两倍，今年 Q3 韩国每卖出 10 部智能机就有 9 部支持生成式 AI",
+      "category": "行业动态",
+      "summary": "据韩媒《电子新闻》报道，今年第三季度，韩国每卖出 10 部智能手机，就有 9 部支持生成式 AI，普及率超过全球平均水平的两倍。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/025.htm",
+      "date": "2026-12-29",
+      "title": "3000 万定制 4 英寸柔性 AMOLED 小方屏，魅族 AI 小方块官宣支持原生 10bit 色深、120Hz 多档高刷",
+      "category": "行业动态",
+      "summary": "魅族 AI 小方块已开启预约， 新机定档 1 月 6 日 14:30 发布 。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/009.htm",
+      "date": "2026-12-29",
+      "title": "腾讯 AI 原生语音助手 Chatterfly 鸿蒙版上线，登陆华为应用市场",
+      "category": "行业动态",
+      "summary": "腾讯 AI 原生语音助手 Chatterfly 鸿蒙版上线，登陆华为应用市场",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/006.htm",
+      "date": "2026-12-29",
+      "title": "英国前内阁大臣用 AI 开发“末日应用”，指导民众应对突发事件如何做好准备",
+      "category": "行业动态",
+      "summary": "当地时间 28 日，据英国《卫报》报道，出于对网络攻击日益频繁的担忧，英国前内阁大臣达伦 · 琼斯 开发了一款“末日应用” ，列出民众应对突发事件需要做的各项准备。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/978.htm",
+      "date": "2026-12-29",
+      "title": "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据",
+      "category": "行业动态",
+      "summary": "近日，多名用户发现 Anthropic 在 Claude Desktop 应用程序中收集大量个人数据，该公司后续回应称系列措施是针对部分账号进行的反滥用测试，目前已关闭。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/977.htm",
+      "date": "2026-12-29",
+      "title": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重",
+      "category": "行业动态",
+      "summary": "消息源 @i冰宇宙 今天（12 月 29 日）在 X 平台发布推文， 对三星 Galaxy S27 Ultra 的 3 倍成像表现表达不满，称其“令人失望”。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/933.htm",
+      "date": "2026-12-29",
+      "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+      "category": "行业动态",
+      "summary": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/915.htm",
+      "date": "2026-12-29",
+      "title": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中， 摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/908.htm",
+      "date": "2026-12-29",
+      "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+      "category": "行业动态",
+      "summary": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/902.htm",
+      "date": "2026-12-29",
+      "title": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/893.htm",
+      "date": "2026-12-29",
+      "title": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/891.htm",
+      "date": "2026-12-29",
+      "title": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
+      "category": "模型发布",
+      "summary": "三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/890.htm",
+      "date": "2026-12-29",
+      "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
+      "category": "行业动态",
+      "summary": "消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文， 爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/873.htm",
+      "date": "2026-12-29",
+      "title": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能",
+      "category": "行业动态",
+      "summary": "全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 28 日）在 X 平台发布推文 ，反驳投资人纳瓦尔 · 拉维坎特（Naval Ravikant）关于 AI 的“赢家通吃”理论。",
+      "source": "IT之家"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/871.htm",
+      "date": "2026-12-29",
+      "title": "苹果诉 OpenAI 窃取商业秘密案新进展：法院要求 OpenAI 提交相关文件，苹果需缩小取证范围",
+      "category": "行业动态",
+      "summary": "苹果诉 OpenAI 窃取商业秘密案新进展：法院要求 OpenAI 提交相关文件，苹果需缩小取证范围",
+      "source": "IT之家"
+    },
+    {
       "date": "2026-12-28",
       "category": "行业动态",
       "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
@@ -2449,13 +2617,13 @@
       "date": "2026-12-02"
     },
     {
-      "date": "2025-03-14",
-      "category": "政策观察",
-      "title": "四部门发布《人工智能生成合成内容标识办法》",
-      "source": "中国网信网",
       "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
-      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。"
+      "date": "2025-03-14",
+      "title": "四部门发布《人工智能生成合成内容标识办法》",
+      "category": "政策观察",
+      "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
+      "source": "中国网信网"
     }
   ],
-  "updated": "2026-12-28T06:47:58.5291212+00:00"
+  "updated": "2026-12-29T07:16:51.6850498+00:00"
 }
