@@ -1,6 +1,93 @@
 {
-  "updated": "2026-12-31T06:35:59.2782716+00:00",
   "articles": [
+    {
+      "source": "IT之家",
+      "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/766.htm",
+      "summary": "2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/761.htm",
+      "summary": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/743.htm",
+      "summary": "在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为。",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/742.htm",
+      "summary": "Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/732.htm",
+      "summary": "天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/731.htm",
+      "summary": "全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文， Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/727.htm",
+      "summary": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/721.htm",
+      "summary": "美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心， 最多运营 8.8 万颗算力卫星。",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/719.htm",
+      "summary": "在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/716.htm",
+      "summary": "Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "IT之家",
+      "title": "蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +",
+      "category": "行业动态",
+      "url": "https://www.ithome.com/1/050/712.htm",
+      "summary": "今天（1 日）上午，渐冻症患者、京东前副总裁蔡磊发布《2027 年蔡磊致渐冻症病友的新年公开信：除了胜利，我们别无选择》。",
+      "date": "2027-01-01"
+    },
     {
       "date": "2026-12-31",
       "source": "IT之家",
@@ -2842,12 +2929,13 @@
       "date": "2026-12-02"
     },
     {
-      "date": "2025-03-14",
       "source": "中国网信网",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "title": "四部门发布《人工智能生成合成内容标识办法》",
       "category": "政策观察",
       "summary": "《办法》明确了显式和隐式标识要求，覆盖生成合成内容的制作与传播，自 2025 年 9 月 1 日起施行。",
-      "title": "四部门发布《人工智能生成合成内容标识办法》",
-      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+      "date": "2025-03-14"
     }
-  ]
+  ],
+  "updated": "2027-01-01T07:04:31.8576978+00:00"
 }
